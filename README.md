@@ -1,5 +1,7 @@
 # receivables-recovery-analytics
 
+[![CI](https://github.com/MAKER117/receivables-recovery-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/MAKER117/receivables-recovery-analytics/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/License-MIT-0F6E56.svg)
+
 Senior-level **Collections, Credit Risk & Portfolio Recovery Analytics** engine built with Python (zero external dependencies), SQLite, and PostgreSQL window-function queries.
 
 > **Synthetic Data Only:** Models 3,000 anonymized accounts and 8,682 contact/Promise-to-Pay (PTP) events in USD (`seed=117`). Zero confidential or real customer data.
